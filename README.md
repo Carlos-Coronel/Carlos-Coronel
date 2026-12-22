@@ -87,7 +87,7 @@ Construyo herramientas que hacen el trabajo más simple.
 ## Actividad
 
 <!-- PROFILE:START -->
-<p><strong>9 repositorios públicos · 1 estrella recibida · 1 seguidor</strong></p>
+<p><strong>9 repositorios públicos · 1 estrella recibida · 2 seguidores</strong></p>
 
 <details>
 <summary><strong>Últimos proyectos actualizados</strong></summary>
